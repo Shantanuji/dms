@@ -1,0 +1,164 @@
+Delivery Management System Workflow (Manual Route)
+Module 1: Super Admin Panel (Web)
+Step 1: Login
+Super Admin logs into the admin panel.
+Dashboard displays:
+Total Clients
+Total Delivery Partners
+Today's Deliveries
+Pending Deliveries
+Pending Payments
+Completed Deliveries
+Step 2: Add Client
+Super Admin creates a new client.
+Enter:
+Client Name
+Mobile Number
+Email (Optional)
+Delivery Address (Manual Entry)
+Billing Address (Optional)
+Payment Type
+Outstanding Balance
+Delivery Notes
+Click Save.
+Client account is created.
+Step 3: Create Delivery
+Click New Delivery.
+Enter:
+Delivery Number
+Client Name
+Delivery Date
+Products
+Quantity
+Total Amount
+Previous Due (if any)
+Delivery Instructions
+Save Delivery.
+Step 4: Create Manual Route
+Super Admin creates routes manually.
+Example:
+Route 1
+Client A
+Client B
+Client C
+Client D
+Assign:
+Delivery Partner
+Delivery Date
+No GPS or automatic route optimization is used.
+Save Route.
+Step 5: Delivery Partner Login
+Delivery Partner logs into the app.
+They can see:
+Today's Assigned Route
+Client List
+Delivery Sequence
+Total Deliveries
+Step 6: Delivery Details
+Selecting a client shows:
+Client Name
+Phone Number
+Manual Address
+Order Details
+Previous Due
+Today's Amount
+Delivery Notes
+Step 7: Update Delivery
+Delivery Partner selects one of:
+Delivered
+Partially Delivered
+Not Delivered
+Rescheduled
+Step 8: Collect Payment
+If payment is collected, enter:
+Amount Received
+Payment Method
+Cash
+UPI
+Bank Transfer
+Card
+Payment Notes (Optional)
+Save.
+Payment updates instantly in the Admin Panel.
+Step 9: Complete Delivery
+Delivery Partner can:
+Mark Delivery Complete
+Add Remarks
+Upload Delivery Photo (Optional)
+Capture Customer Signature (Optional)
+Module 2: Client App
+Client logs into the app.
+Dashboard displays:
+Delivery History
+Current Delivery
+Outstanding Balance
+Payment History
+Step 10: Client Updates Information
+Client can request changes to:
+Name
+Mobile Number
+Delivery Address
+Delivery Instructions
+The Super Admin reviews and approves or rejects the requested changes.
+Step 11: Client Payment
+Client can:
+View Outstanding Amount
+Pay Online
+View Payment History
+Download Receipt
+Once payment is successful:
+Admin Panel updates.
+Outstanding balance is reduced.
+Module 3: Reports
+The Super Admin can view:
+Delivery Report
+Completed Deliveries
+Pending Deliveries
+Failed Deliveries
+Payment Report
+Collected Payments
+Pending Payments
+Client-wise Balance
+Delivery Partner Report
+Assigned Deliveries
+Completed Deliveries
+Collections
+Performance
+Complete Workflow
+Super Admin Login
+        │
+        ▼
+Add Client
+        │
+        ▼
+Create Delivery
+        │
+        ▼
+Create Manual Route
+        │
+        ▼
+Assign Delivery Partner
+        │
+        ▼
+Delivery Partner App
+        │
+        ▼
+View Client List
+        │
+        ▼
+Deliver Order
+        │
+        ▼
+Collect Payment
+        │
+        ▼
+Update Delivery Status
+        │
+        ▼
+Admin Panel Updates
+        │
+        ▼
+Client App Updates
+        │
+        ▼
+Reports & Payment History

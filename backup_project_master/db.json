@@ -1,0 +1,334 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Super Admin",
+      "username": "admin",
+      "password": "$2a$10$gFBGevA6WWdNtrkcCS/1y.M5CaFhlbr5AYakKtm8W1gtddyJqyyEy",
+      "role": "super_admin",
+      "mobile": "9876543210",
+      "email": "admin@dms.com",
+      "status": "active",
+      "client_id": null
+    },
+    {
+      "id": 3,
+      "name": "Jane Smith",
+      "username": "driver2",
+      "password": "$2a$10$UD5y7Rg/HXC3sI8yJSWdj.DYzy75eS4Pbg2CFFly1y.zTJ4NFW1Le",
+      "role": "delivery_partner",
+      "mobile": "9876543212",
+      "email": "jane@dms.com",
+      "status": "active",
+      "client_id": null
+    },
+    {
+      "id": 4,
+      "name": "Client B Portal",
+      "username": "clientb_991",
+      "password": "$2a$10$HatuMHSr6r/xPAzgfmRuY.8Z9aKX0DLuaG22FZvbm0ysXzLB8uKsC",
+      "role": "client",
+      "mobile": "9123456782",
+      "email": "clientb@example.com",
+      "status": "active",
+      "client_id": 2
+    },
+    {
+      "id": 5,
+      "name": "shantanu kumar Portal",
+      "username": "client_shantanukumar_896",
+      "password": "$2a$10$PgJc5Bn69hwK0pzVl6wYGOlXyuEOKBp0kA0p6HeiWEO/Ccsnu7/RK",
+      "role": "client",
+      "mobile": "6201147897",
+      "email": "shantanujha.62@gmail.com",
+      "status": "active",
+      "client_id": 5
+    }
+  ],
+  "routes": [
+    {
+      "id": 1,
+      "route_code": "R-KLN",
+      "name": "Kalyan Zone",
+      "category": "Kalyan",
+      "driver_id": 3,
+      "status": "active",
+      "notes": "Kalyan City & Suburbs Operations",
+      "subcategories": [
+        {
+          "id": 101,
+          "name": "Kalyan West",
+          "code": "KLN-W",
+          "driver_id": 3,
+          "order_index": 1
+        },
+        {
+          "id": 103,
+          "name": "Kala Talav",
+          "code": "KLN-KT",
+          "driver_id": 3,
+          "order_index": 3
+        },
+        {
+          "id": 104,
+          "name": "Dombivli",
+          "code": "DMB",
+          "driver_id": 3,
+          "order_index": 4
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "route_code": "R-THN",
+      "name": "Thane Zone",
+      "category": "Thane",
+      "driver_id": 3,
+      "status": "active",
+      "notes": "Thane City & Highway Belts",
+      "subcategories": [
+        {
+          "id": 201,
+          "name": "Thane West",
+          "code": "THN-W",
+          "driver_id": 3,
+          "order_index": 1
+        },
+        {
+          "id": 202,
+          "name": "Majiwada",
+          "code": "THN-MJ",
+          "driver_id": 3,
+          "order_index": 2
+        },
+        {
+          "id": 203,
+          "name": "Ghodbunder Road",
+          "code": "THN-GB",
+          "driver_id": 3,
+          "order_index": 3
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "route_code": "R-NVM",
+      "name": "Navi Mumbai Zone",
+      "category": "Navi Mumbai",
+      "driver_id": 3,
+      "status": "active",
+      "notes": "Navi Mumbai Commercial Sectors",
+      "subcategories": [
+        {
+          "id": 301,
+          "name": "Vashi Sector 17",
+          "code": "NVM-VSH",
+          "driver_id": 3,
+          "order_index": 1
+        },
+        {
+          "id": 302,
+          "name": "Nerul MIDC",
+          "code": "NVM-NRL",
+          "driver_id": 3,
+          "order_index": 2
+        }
+      ]
+    }
+  ],
+  "clients": [
+    {
+      "id": 1,
+      "name": "Client A Paper Mart",
+      "mobile": "9123456781",
+      "email": "clienta@example.com",
+      "delivery_address": "Shop 12, Kalyan West Market",
+      "billing_address": "Shop 12, Kalyan West Market",
+      "area_route_id": 1,
+      "subcategory_id": 101,
+      "sequence_order": 1,
+      "client_username": "clienta_101"
+    },
+    {
+      "id": 2,
+      "name": "Client B",
+      "mobile": "9123456782",
+      "email": "clientb@example.com",
+      "delivery_address": "456 East Lane, Suite 10, Thane West",
+      "billing_address": "456 East Lane, Suite 10, Thane West",
+      "area_route_id": 2,
+      "subcategory_id": 201,
+      "sequence_order": 1,
+      "client_username": "clientb_991"
+    },
+    {
+      "id": 3,
+      "name": "Client C Print Works",
+      "mobile": "9123456783",
+      "email": "clientc@example.com",
+      "delivery_address": "789 South Road, Kala Talav",
+      "billing_address": "789 South Road, Kala Talav",
+      "area_route_id": 1,
+      "subcategory_id": 101,
+      "sequence_order": 1,
+      "client_username": "clientc_223"
+    },
+    {
+      "id": 4,
+      "name": "Client D Traders",
+      "mobile": "9123456784",
+      "email": "clientd@example.com",
+      "delivery_address": "101 West Blvd, Majiwada, Thane",
+      "billing_address": "101 West Blvd, Majiwada, Thane",
+      "area_route_id": 2,
+      "subcategory_id": 202,
+      "sequence_order": 2,
+      "client_username": "clientd_401"
+    },
+    {
+      "id": 5,
+      "name": "shantanu kumar",
+      "mobile": "6201147897",
+      "email": "shantanujha.62@gmail.com",
+      "delivery_address": "Shantanu Kumar Kalyan East",
+      "billing_address": "Shantanu Kumar Kalyan East",
+      "area_route_id": 1,
+      "subcategory_id": 101,
+      "sequence_order": 1,
+      "client_username": "client_shantanukumar_896"
+    }
+  ],
+  "deliveries": [
+    {
+      "id": 1,
+      "delivery_number": "DEL-1001",
+      "client_id": 1,
+      "delivery_date": "2026-07-22",
+      "total_amount": 1200,
+      "previous_due": 0,
+      "instructions": "Leave at front desk",
+      "status": "pending",
+      "remarks": "",
+      "photo_url": "",
+      "signature_data": "",
+      "workflow_combination": "delivery_payment",
+      "otp_required": true,
+      "otp_code": "481516",
+      "challan_number": "",
+      "is_temporary": false,
+      "items": [
+        {
+          "product_name": "Pan Kraft Paper 80GSM",
+          "quantity": 10,
+          "unit_price": 100,
+          "total_price": 1000
+        },
+        {
+          "product_name": "Duplex Board 250GSM",
+          "quantity": 2,
+          "unit_price": 100,
+          "total_price": 200
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "delivery_number": "DEL-1002",
+      "client_id": 2,
+      "delivery_date": "2026-07-22",
+      "total_amount": 450,
+      "previous_due": 0,
+      "instructions": "",
+      "status": "pending",
+      "remarks": "",
+      "photo_url": "",
+      "signature_data": "",
+      "workflow_combination": "delivery_only",
+      "otp_required": false,
+      "otp_code": "",
+      "challan_number": "",
+      "is_temporary": false,
+      "items": [
+        {
+          "product_name": "Writing Paper A4 Bundle",
+          "quantity": 3,
+          "unit_price": 150,
+          "total_price": 450
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "delivery_number": "DEL-1003",
+      "client_id": 3,
+      "delivery_date": "2026-07-22",
+      "total_amount": 350,
+      "previous_due": 0,
+      "instructions": "",
+      "status": "pending",
+      "remarks": "",
+      "photo_url": "",
+      "signature_data": "",
+      "workflow_combination": "delivery_payment_challan",
+      "otp_required": true,
+      "otp_code": "234299",
+      "challan_number": "",
+      "is_temporary": false,
+      "items": [
+        {
+          "product_name": "Newsprint Rolls",
+          "quantity": 1,
+          "unit_price": 350,
+          "total_price": 350
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "delivery_number": "s",
+      "client_id": 3,
+      "route_id": 2,
+      "delivery_date": "2026-07-08",
+      "total_amount": 0,
+      "previous_due": 0,
+      "instructions": "ss",
+      "status": "pending",
+      "remarks": "",
+      "photo_url": "",
+      "signature_data": "",
+      "workflow_combination": "delivery_only",
+      "otp_required": false,
+      "otp_code": "",
+      "challan_number": "",
+      "is_temporary": false,
+      "items": [
+        {
+          "product_name": "af",
+          "quantity": 1,
+          "unit_price": 0,
+          "total_price": 0
+        }
+      ]
+    }
+  ],
+  "payments": [
+    {
+      "id": 1,
+      "client_id": 3,
+      "delivery_id": null,
+      "amount_received": 500,
+      "payment_method": "cash",
+      "notes": "",
+      "payment_date": "2026-07-30"
+    }
+  ],
+  "settings": {
+    "business_name": "Paper Wholesale DMS",
+    "currency": "₹",
+    "delivery_types": [
+      "Standard",
+      "Express"
+    ]
+  },
+  "system_notifications": []
+}

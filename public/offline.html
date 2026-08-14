@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full bg-slate-950 text-slate-100">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offline - Delivery Management System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="theme-color" content="#2563eb">
+</head>
+<body class="h-full bg-slate-950 text-slate-100 font-sans antialiased flex items-center justify-center p-4">
+    <div class="max-w-md w-full bg-slate-900/90 border border-slate-800 rounded-3xl p-8 shadow-2xl backdrop-blur-xl text-center space-y-6">
+        <div class="w-20 h-20 bg-gradient-to-tr from-amber-500/20 to-indigo-500/20 border border-amber-500/30 rounded-2xl flex items-center justify-center mx-auto shadow-lg shadow-amber-500/10">
+            <i class="fa-solid fa-wifi-slash text-3xl text-amber-400"></i>
+        </div>
+
+        <div class="space-y-2">
+            <h1 class="text-2xl font-black text-white tracking-tight">You are offline</h1>
+            <p class="text-sm text-slate-400 leading-relaxed">
+                It looks like your internet connection is currently unavailable. Some cached pages may still be accessible.
+            </p>
+        </div>
+
+        <div class="pt-2 flex flex-col gap-3">
+            <button onclick="window.location.reload()" class="w-full py-3 px-5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold shadow-lg shadow-indigo-600/30 transition duration-200 flex items-center justify-center gap-2">
+                <i class="fa-solid fa-rotate-right"></i>
+                <span>Retry Connection</span>
+            </button>
+            <button onclick="window.history.back()" class="w-full py-3 px-5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 font-medium border border-slate-700/60 transition duration-200">
+                Go Back
+            </button>
+        </div>
+
+        <div class="border-t border-slate-800/80 pt-4 text-xs text-slate-500 flex items-center justify-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
+            <span>DMS Progressive Web App</span>
+        </div>
+    </div>
+</body>
+</html>
